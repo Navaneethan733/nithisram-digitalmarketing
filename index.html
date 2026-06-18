@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   
+    <div id="loader">
+        <span class="loader">Stackly</span>
+    </div>
+
+    <nav class="navbar pill-navbar" id="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="logo">
+                <img class="logo2" src="./Images/logo.webp" alt="Stackly Logo"/>
+            </a> 
+            
+            <ul class="nav-menu pill-menu" id="nav-menu">
+                <li class="dropdown pill-dropdown">
+                    <a href="./index.html" style="color: rgb(236, 154, 40);" class="nav-link pill-link dropdown-toggle">Home <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content pill-dropdown">
+                        <a href="./Pages/home2.html">Home2</a>
+                    </div>
+                </li>
+                <li><a href="./Pages/about.html" class="nav-link pill-link">About</a></li>
+                <li><a href="./Pages/service.html" class="nav-link pill-link">Service</a></li>
+                <li><a href="./Pages/error.html" class="nav-link pill-link">Blog</a></li>
+                <li><a href="./Pages/contact.html" class="nav-link pill-link">Contact</a></li>
+                <li><a href="./Pages/dashboard.html" class="nav-link pill-link">Dashboard</a></li>
+                <li class="signin-mobile"><a href="./Pages/signin.html" class="nav-link pill-link"><i class="fa-solid fa-user"></i> Sign In</a></li>
+            </ul>
+            
+        
+            <a href="./Pages/signin.html" class="signin-btn pill-signin"><i class="fa-solid fa-user"></i> Sign In</a>
+            
+            <div class="hamburger pill-hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+<section id="reference-hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="container">
+        <div class="ref-hero-grid">
+            <div class="ref-hero-text" data-aos="fade-right" data-aos-duration="1200">
+                <h1 class="ref-title">Your <strong>Ultimate</strong><br><span class="icon-d-wrapper"><span class="icon-d"></span>D</span>igital Agency</h1>
+                <p class="ref-desc">Highlights the partnership between the client's vision and the agency's technical and creative skills. Proin efficitur, mauris vel condimentum pulvinar, velit orci consectetur ligula, eget egestas magna vision and the agency's technical</p>
+                
+                <div class="ref-actions">
+                    <a href="./Pages/contact.html" class="ref-btn">
+                        <span class="ref-btn-icon"><i class="fas fa-chevron-right"></i></span>
+                        GET IN TOUCH
+                    </a>
+                    
+                    <div class="ref-satisfaction">
+                        <div class="ref-avatars">
+                            <img src="./Images/p1.webp" alt="Client 1">
+                            <img src="./Images/p2.webp" alt="Client 2">
+                            <img src="./Images/p3.webp" alt="Client 3">
+                            <div class="ref-avatar-count">30k</div>
+                        </div>
+                        <div class="ref-satisfaction-text">
+                            Our 30k Satisfaction<br><span>Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ref-hero-visual" data-aos="fade-left" data-aos-duration="1200">
+                <div class="animated-tech-graphic">
+                    <div class="tech-ring ring-1"></div>
+                    <div class="tech-ring ring-2"></div>
+                    <div class="tech-ring ring-3"></div>
+                    <div class="tech-core">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="tech-satellite sat-1"><i class="fas fa-chart-line"></i></div>
+                    <div class="tech-satellite sat-2"><i class="fas fa-bullseye"></i></div>
+                    <div class="tech-satellite sat-3"><i class="fas fa-bolt"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services-section" data-aos="fade-up">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Digital Marketing Services</span>
+            <h2>Our Specialized Services</h2>
+            <p>End-to-end solutions tailored for maximum ROI</p>
+        </div>
+        
+        <div class="services-wrapper">
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <div class="icon-bg google"></div>
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Google Ads Mastery</h3>
+                        <ul>
+                            <li>Performance Max Campaigns</li>
+                            <li>Google Shopping Optimization</li>
+                            <li>YouTube Video Ads</li>
+                            <li>Dynamic Search Ads</li>
+                        </ul>
+                        <div class="service-results">
+                            <span>16.2x Avg ROAS</span>
+                            <span>2.8% CTR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <div class="icon-bg meta"></div>
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Meta Advantage+ Expert</h3>
+                        <ul>
+                            <li>Advantage+ Shopping Campaigns</li>
+                            <li>CAPI Server-Side Tracking</li>
+                            <li>Dynamic Product Ads</li>
+                            <li>Value Optimization</li>
+                        </ul>
+                        <div class="service-results">
+                            <span>15x ROAS</span>
+                            <span>4.7% Conversion Rate</span>
+                        </div>
+                    </div>
+                    <div class="popular-badge">Most Popular</div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <div class="icon-bg cro"></div>
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>CRO & Landing Pages</h3>
+                        <ul>
+                            <li>High-converting landing pages</li>
+                            <li>A/B testing frameworks</li>
+                            <li>Heatmap analysis</li>
+                            <li>Conversion funnels</li>
+                        </ul>
+                        <div class="service-results">
+                            <span>47% Lift</span>
+                            <span>Avg Increase</span>
+                        </div>
+                    </div>
+                </div>
+
+             
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="portfolio-section" data-aos="fade-up">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Case Studies</span>
+            <h2>Work That Speaks For Itself</h2>
+            <p>See how we've helped brands achieve exponential growth and scale effectively.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="portfolio-img-wrap">
+                    <img src="./Images/h3.webp" alt="Project 1">
+                    <div class="portfolio-overlay">
+                        <a href="./Pages/error.html" class="view-btn">View Case Study</a>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <h3>E-Commerce Scaling</h3>
+                    <p>+450% Revenue in 6 Months</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="portfolio-img-wrap">
+                    <img src="./Images/h4.webp" alt="Project 2">
+                    <div class="portfolio-overlay">
+                        <a href="./Pages/error.html" class="view-btn">View Case Study</a>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <h3>SaaS Lead Gen</h3>
+                    <p>3x Lower Cost Per Acquisition</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="portfolio-img-wrap">
+                    <img src="./Images/bg1_2_70.webp" alt="Project 3">
+                    <div class="portfolio-overlay">
+                        <a href="./Pages/error.html" class="view-btn">View Case Study</a>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <h3>B2B Conversions</h3>
+                    <p>Generated $2M+ Pipeline</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="stats-section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-number">248+</div>
+                <div class="stat-label">Active Clients</div>
+                <div class="stat-line"></div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-number">14.7x</div>
+                <div class="stat-label">Avg ROAS</div>
+                <div class="stat-line"></div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat-number">₹47Cr</div>
+                <div class="stat-label">Ad Spend Managed</div>
+                <div class="stat-line"></div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="stat-number">99.2%</div>
+                <div class="stat-label">Uptime SLA</div>
+                <div class="stat-line"></div>
+            </div>
+        </div>
+        <div class="stats-cta" data-aos="zoom-in" data-aos-delay="500">
+            <h3>Ready to Scale With Guaranteed Results?</h3>
+            <a href="./Pages/error.html" class="cta-button">Start Your Campaign</a>
+        </div>
+    </div>
+</section>
+
+<section class="pricing-section" data-aos="fade-up">
+    <div class="container">
+        <div class="pricing-header">
+            <h2>Simple Transparent Pricing</h2>
+            <p>Monthly retainers based on ad spend. No hidden fees or contracts.</p>
+        </div>
+        
+        <div class="pricing-tabs">
+            <button class="tab-btn active" data-plan="monthly">Monthly</button>
+            <button class="tab-btn" data-plan="yearly">Yearly <span>(Save 15%)</span></button>
+        </div>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card" data-plan="starter">
+                <div class="plan-header">
+                    <h3>Starter</h3>
+                    <div class="price-wrapper">
+                        <div class="price monthly-price">₹45,000<small>/mo</small></div>
+                        <div class="price yearly-price">₹4.59L<small>/yr</small></div>
+                    </div>
+                </div>
+                <ul class="features">
+                    <li>1 Ad Platform</li>
+                    <li>₹5L Monthly Spend</li>
+                    <li>Weekly Reporting</li>
+                    <li>Email Support</li>
+                    <li>Basic Optimization</li>
+                </ul>
+                <a href="./Pages/error.html" class="plan-cta">Choose Starter</a>
+            </div>
+            
+            <div class="pricing-card popular">
+                <div class="plan-badge">Most Popular</div>
+                <div class="plan-header">
+                    <h3>Growth</h3>
+                    <div class="price-wrapper">
+                        <div class="price monthly-price">₹85,000<small>/mo</small></div>
+                        <div class="price yearly-price">₹8.67L<small>/yr</small></div>
+                    </div>
+                </div>
+                <ul class="features">
+                    <li>3 Ad Platforms</li>
+                    <li>₹15L Monthly Spend</li>
+                    <li>Daily Optimization</li>
+                    <li>Phone Support</li>
+                    <li>Creative Production</li>
+                    <li>A/B Testing</li>
+                </ul>
+                <a href="./Pages/error.html" class="plan-cta">Choose Growth</a>
+            </div>
+            
+            <div class="pricing-card" data-plan="enterprise">
+                <div class="plan-header">
+                    <h3>Enterprise</h3>
+                    <div class="price-wrapper">
+                        <div class="price monthly-price">₹1,50,000+<small>/mo</small></div>
+                        <div class="price yearly-price">₹15.3L+<small>/yr</small></div>
+                    </div>
+                </div>
+                <ul class="features">
+                    <li>All Platforms</li>
+                    <li>₹50L+ Monthly Spend</li>
+                    <li>Dedicated Manager</li>
+                    <li>24/7 Priority Support</li>
+                    <li>Custom Strategy</li>
+                    <li>White-label Reporting</li>
+                    <li>API Integration</li>
+                </ul>
+                <a href="./Pages/error.html" class="plan-cta enterprise">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="whyus-zone">
+    <div class="content-wrapper">
+        <div class="title-block">
+            <h2 class="main-title" data-aos="fade-up">Why Choose Us</h2>
+            <p class="subtitle-text" data-aos="fade-up" data-aos-delay="200">Proven marketing strategies that deliver real results</p>
+        </div>
+        <div class="layout-grid">
+            <div class="visual-panel" data-aos="fade-right">
+                <img src="./Images/h3.webp" alt="Marketing Strategy" class="hero-photo">
+                <div class="photo-shield">
+                    <div class="data-popup">
+                        <div class="growth-number">+300%</div>
+                        <div class="metric-label">Avg Client Growth</div>
+                    </div>
+                </div>
+            </div>
+            <div class="benefits-column" data-aos="fade-left">
+                <div class="benefit-box">
+                    <div class="benefit-symbol">📊</div>
+                    <h3 class="benefit-heading">Data-Driven</h3>
+                    <p class="benefit-description">Every decision backed by real analytics and proven methodologies</p>
+                </div>
+                <div class="benefit-box">
+                    <div class="benefit-symbol">⚡</div>
+                    <h3 class="benefit-heading">Fast Results</h3>
+                    <p class="benefit-description">See measurable growth within first 30 days guaranteed</p>
+                </div>
+                <div class="benefit-box">
+                    <div class="benefit-symbol">🎯</div>
+                    <h3 class="benefit-heading">Targeted Strategy</h3>
+                    <p class="benefit-description">Custom campaigns for your specific industry and audience</p>
+                </div>
+                <div class="benefit-box">
+                    <div class="benefit-symbol">🛡️</div>
+                    <h3 class="benefit-heading">Risk Free</h3>
+                    <p class="benefit-description">No results? No payment. Full performance guarantee</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="crew-strip">
+    <div class="crew-shell">
+        <div class="crew-heading">
+            <h2 class="crew-title" data-aos="fade-up">People Behind Your Growth</h2>
+            <p class="crew-text" data-aos="fade-up" data-aos-delay="200">
+                A small, senior team obsessed with performance marketing
+            </p>
+        </div>
+
+        <div class="crew-row">
+            <!-- Member 1 -->
+            <article class="crew-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="crew-photo-wrap">
+                    <img src="./Images/p3.webp" alt="Emma" class="crew-photo">
+                    <div class="crew-photo-layer"></div>
+                    <div class="crew-hover">
+                         <div class="crew-socials">
+                            <a href="./Pages/error.html" class="crew-social crew-fb"><i class="fab fa-facebook-f"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-tw"><i class="fab fa-twitter"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-ig"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="crew-meta">
+                    <h3 class="crew-name">Emma Johnson</h3>
+                    <p class="crew-role">Head of Strategy</p>
+                    <p class="crew-tag">Global brands, B2B & SaaS</p>
+                </div>
+            </article>
+
+            <!-- Member 2 -->
+            <article class="crew-card crew-offset" data-aos="fade-up" data-aos-delay="200">
+                <div class="crew-photo-wrap">
+                    <img src="./Images/p2.webp" alt="David" class="crew-photo">
+                    <div class="crew-photo-layer"></div>
+                    <div class="crew-hover">
+                        <div class="crew-socials">
+                            <a href="./Pages/error.html" class="crew-social crew-fb"><i class="fab fa-facebook-f"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-tw"><i class="fab fa-twitter"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-ig"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="crew-meta">
+                    <h3 class="crew-name">David Park</h3>
+                    <p class="crew-role">Performance Lead</p>
+                    <p class="crew-tag">Paid ads · CRO · funnels</p>
+                </div>
+            </article>
+
+            <!-- Member 3 -->
+            <article class="crew-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="crew-photo-wrap">
+                    <img src="./Images/p1.webp" alt="Sophia" class="crew-photo">
+                    <div class="crew-photo-layer"></div>
+                    <div class="crew-hover">
+                        <div class="crew-socials">
+                            <a href="./Pages/error.html" class="crew-social crew-fb"><i class="fab fa-facebook-f"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-tw"><i class="fab fa-twitter"></i></a>
+                            <a href="./Pages/error.html" class="crew-social crew-ig"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="crew-meta">
+                    <h3 class="crew-name">Sophia Rao</h3>
+                    <p class="crew-role">Social Content Lead</p>
+                    <p class="crew-tag">Short-form, reels & UGC</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+
+<section class="reviews-panel">
+    <div class="reviews-wrapper">
+        <div class="header-section">
+            <h2 class="reviews-title" data-aos="fade-up">Real Client Reviews</h2>
+            <p class="reviews-subtitle" data-aos="fade-up" data-aos-delay="200">Don't just take our word for it</p>
+        </div>
+        <div class="reviews-masonry">
+            <div class="review-cluster big-review" data-aos="fade-up" data-aos-delay="100">
+                <div class="review-header">
+                    <img src="./Images/p1 (1).webp" alt="Sarah Chen" class="review-avatar-img">
+                    <div class="review-person">
+                        <h4 class="client-name">Sarah Chen</h4>
+                        <span class="client-role">CEO, ShopSphere</span>
+                    </div>
+                    <div class="review-score">5.0</div>
+                </div>
+                <div class="review-body">
+                    <p>"Transformed our e-commerce from $10K to $250K monthly revenue in 6 months. Best ROI we've ever seen!"</p>
+                </div>
+                <div class="review-footer">
+                    <div class="stars-container">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <div class="review-impact">
+                        <span class="impact-tag">25x Revenue</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-stack small-review" data-aos="fade-up" data-aos-delay="200">
+                <img src="./Images/p1 (2).webp" alt="Mike R." class="review-avatar-img small">
+                <div class="review-person">
+                    <h4 class="client-name">Mike R.</h4>
+                    <span class="client-role">Founder, CodeFlow</span>
+                </div>
+                <div class="review-body short">
+                    <p>"Grew SaaS from 500 to 5K users. Incredible LinkedIn targeting!"</p>
+                </div>
+                <div class="stars-container">
+                    <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                </div>
+            </div>
+            
+            <div class="review-stack small-review right-offset" data-aos="fade-up" data-aos-delay="300">
+                <img src="./Images/p1 (3).webp" alt="Priya S." class="review-avatar-img small">
+                <div class="review-person">
+                    <h4 class="client-name">Priya S.</h4>
+                    <span class="client-role">Owner, Spice Haven</span>
+                </div>
+                <div class="review-body short">
+                    <p>"10x Instagram growth + constant bookings!"</p>
+                </div>
+                <div class="stars-container">
+                    <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                </div>
+            </div>
+            
+            <div class="review-card medium-review" data-aos="fade-up" data-aos-delay="400">
+                <div class="review-header">
+                    <img src="./Images/p5.webp" alt="David Kim" class="review-avatar-img">
+                    <div class="review-person">
+                        <h4 class="client-name">David Kim</h4>
+                        <span class="client-role">Marketing Director</span>
+                    </div>
+                    <div class="review-score">5.0</div>
+                </div>
+                <div class="review-body">
+                    <p>"Email automation turned one-time buyers into repeat customers. ROI through the roof!"</p>
+                </div>
+                <div class="review-footer">
+                    <div class="stars-container">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="reviews-total">
+            <div class="total-score">4.9/5</div>
+            <div class="total-stats">500+ Happy Clients</div>
+        </div>
+    </div>
+</section>
+
+
+<section class="cta-zone">
+    <div class="cta-container">
+        <div class="cta-main">
+            <div class="cta-textblock" data-aos="fade-right">
+                <h2 class="cta-bigtext">Ready to Scale Your Business?</h2>
+                <p class="cta-subtext">Join 500+ companies growing 3x faster with our proven marketing systems</p>
+                <div class="cta-buttons">
+                    <a href="./Pages/error.html" class="primary-cta">Start Free Trial</a>
+                    <a href="./Pages/error.html" class="secondary-cta">Watch Demo</a>
+                </div>
+              
+            </div>
+            <div class="cta-visual" data-aos="fade-left">
+                <img src="./Images/h4.webp" alt="Marketing Growth" class="hero-cta-image">
+                <div class="image-overlay">
+                    <div class="overlay-content">
+                        <div class="stat-badge">+100%</div>
+                        <div class="stat-text">Safe & Secure</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="process-strip">
+    <div class="process-shell">
+        <div class="process-head">
+            <h2 class="process-title" data-aos="fade-up">How We Grow Your Business</h2>
+            <p class="process-sub" data-aos="fade-up" data-aos-delay="200">
+                A clear, simple framework that turns traffic into revenue
+            </p>
+        </div>
+
+        <div class="process-flow">
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-badge">01</div>
+                <h3 class="step-title">Audit & Strategy</h3>
+                <p class="step-text">We review your current marketing, competitors and funnel to plan quick wins.</p>
+            </div>
+
+            <div class="process-connector"></div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                <div class="step-badge">02</div>
+                <h3 class="step-title">Launch & Test</h3>
+                <p class="step-text">We launch campaigns, A/B test creatives and optimize for conversions.</p>
+            </div>
+
+            <div class="process-connector"></div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                <div class="step-badge">03</div>
+                <h3 class="step-title">Scale & Report</h3>
+                <p class="step-text">We scale winners, cut waste and share simple, transparent reports.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq-zone" data-aos="fade-up">
+    <div class="faq-container">
+        <div class="faq-header">
+            <h2 class="faq-title" data-aos="fade-up" data-aos-delay="100">Frequently Asked Questions</h2>
+            <p class="faq-subtitle" data-aos="fade-up" data-aos-delay="200">Everything you need to know before we start working together</p>
+        </div>
+        
+        <div class="faq-grid">
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="faq-question">
+                    How fast do you deliver results?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Most clients see measurable growth within 30 days. We focus on quick wins first, then scale what works.
+                </div>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="faq-question">
+                    What platforms do you specialize in?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Google Ads, Meta Ads, LinkedIn, TikTok, YouTube, SEO, email automation, and conversion rate optimization.
+                </div>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="faq-question">
+                    Do you offer contracts or month-to-month?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Month-to-month with 30-day notice. No long-term contracts. You stay only if you're getting results.
+                </div>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                <div class="faq-question">
+                    What's your minimum budget?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    $5K/month ad spend minimum. We only work with businesses ready to scale seriously.
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-cta" data-aos="zoom-in" data-aos-delay="700">
+            <a href="./Pages/error.html" class="cta-button">Still have questions? Let's talk</a>
+        </div>
+    </div>
+</section>
+
+<section class="brands-showcase" data-aos="fade-up">
+    <div class="brands-container">
+        <div class="brands-header">
+            <h2 class="brands-title" data-aos="fade-down">Trusted By Leading Companies</h2>
+            <p class="brands-subtitle" data-aos="fade-up" data-aos-delay="200">Join 500+ businesses who've scaled with our expertise</p>
+        </div>
+        
+        <div class="brands-marquee" data-aos="zoom-in" data-aos-delay="400">
+            <div class="brands-track">
+                <div class="brand-logo">
+                    <div class="logo-placeholder google">Google</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder shopify">Shopify</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder hubspot">HubSpot</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder slack">Slack</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder airbnb">Airbnb</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder stripe">Stripe</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder google">Google</div>
+                </div>
+                <div class="brand-logo">
+                    <div class="logo-placeholder shopify">Shopify</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="brands-stats" data-aos="fade-up" data-aos-delay="600">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="700">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Active Clients</span>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="800">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Countries</span>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="900">
+                <span class="stat-number">$250M+</span>
+                <span class="stat-label">Ad Spend Managed</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-row-1">
+            <div class="company-block">
+                <h3 class="company-name">Stackly</h3>
+                <p class="company-desc">We help businesses scale through performance marketing. No contracts, results-driven approach with 300%+ average client growth.</p>
+                <div class="company-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@stackly.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quick-links-block">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./Pages/about.html">About</a></li>
+                    <li><a href="./Pages/service.html">Service</a></li>
+                    <li><a href="./Pages/blog.html">Blog</a></li>
+                    <li><a href="./Pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="address-block">
+                <h4>Visit Us</h4>
+                <p>123 Marketing Street<br>Business District<br>Salem, Tamil Nadu 636001<br>India</p>
+            </div>
+        </div>
+
+        <div class="footer-row-2">
+            <div class="map-placeholder">
+                <div class="map-icon">📍</div>
+                <iframe
+                class="map1"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.1616097152896!2d78.1739798!3d11.682956599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e0!3m2!1sen!2sin!4v1757488188623!5m2!1sen!2sin"
+                width="100%"
+                height="150"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+        </div>
+
+        <div class="footer-row-3">
+            <div class="copyright">
+                <p>&copy; 2026 GrowthForge Digital. All rights reserved.</p>
+            </div>
+            <div class="social-row">
+                <a href="./Pages/error.html" class="social-link facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="./Pages/error.html" class="social-link twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="./Pages/error.html" class="social-link instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="./Pages/error.html" class="social-link linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const pricingCards = document.querySelectorAll('.pricing-card');
+    
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const planType = this.getAttribute('data-plan');
+            
+            // Remove active class from all tabs
+            tabBtns.forEach(b => b.classList.remove('active'));
+            // Add active to clicked tab
+            this.classList.add('active');
+            
+            // Toggle prices based on plan
+            pricingCards.forEach(card => {
+                const monthlyPrice = card.querySelector('.monthly-price');
+                const yearlyPrice = card.querySelector('.yearly-price');
+                
+                if (planType === 'monthly') {
+                    monthlyPrice.style.display = 'block';
+                    yearlyPrice.style.display = 'none';
+                } else {
+                    monthlyPrice.style.display = 'none';
+                    yearlyPrice.style.display = 'block';
+                }
+            });
+        });
+    });
+});
+
+</script>
+
+<script>
+document.getElementById('leadCapture').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const email = this.querySelector('input[type="email"]').value;
+    const phone = this.querySelector('input[type="tel"]').value;
+    const company = this.querySelector('input[type="text"]').value;
+    
+    if (email && phone && company) {
+        window.location.href = './Pages/error.html?status=success&email=' + encodeURIComponent(email);
+    } else {
+        alert('Please fill all required fields (email, phone, company)');
+    }
+});
+</script>
+
+
+<script>
+document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+        const faqItem = question.parentElement;
+        const isActive = faqItem.classList.contains('active');
+        
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        
+        if (!isActive) {
+            faqItem.classList.add('active');
+        }
+    });
+});
+</script>
+
+
+<script>
+document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelector('.tab-btn.active').classList.remove('active');
+        btn.classList.add('active');
+        
+        const plan = btn.dataset.plan;
+        document.querySelectorAll('.monthly-price, .yearly-price').forEach(price => {
+            price.classList.remove('active');
+        });
+        document.querySelectorAll(`.${plan}-price`).forEach(price => {
+            price.classList.add('active');
+        });
+    });
+});
+</script>
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            const dropdowns = document.querySelectorAll('.pill-dropdown');
+            const navbar = document.querySelector('.navbar');
+
+            // Navbar scroll effect
+            window.addEventListener('scroll', () => {
+                navbar.style.top = window.scrollY > 50 ? '0rem' : '0rem';
+            });
+
+            // Hamburger toggle
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                document.body.classList.toggle('menu-open');
+            });
+
+            // Mobile dropdown toggle
+            dropdowns.forEach(function(dropdown) {
+                const toggle = dropdown.querySelector('.dropdown-toggle');
+                toggle.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        dropdown.classList.toggle('active');
+                        return false;
+                    }
+                });
+            });
+
+            document.querySelectorAll('.pill-link, .dropdown-content a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        setTimeout(() => {
+                            hamburger.classList.remove('active');
+                            navMenu.classList.remove('active');
+                            document.body.classList.remove('menu-open');
+                            dropdowns.forEach(d => d.classList.remove('active'));
+                        }, 200);
+                    }
+                });
+            });
+
+            // Close dropdowns on outside click
+            document.addEventListener('click', function(e) {
+                if (!navbar.contains(e.target)) {
+                    dropdowns.forEach(d => d.classList.remove('active'));
+                }
+            });
+        });
+    </script>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: false,
+            mirror: true,
+            offset: 100,
+        });
+    </script>
+
+    <script>
+        window.addEventListener("load", function () {
+            const loader = document.getElementById("loader");
+            setTimeout(() => {
+                loader.style.opacity = "0";
+                loader.style.pointerEvents = "none";
+                setTimeout(() => {
+                    loader.style.display = "none";
+                }, 500);
+            }, 1100);
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if(document.querySelector('.typed-text')) {
+                new Typed('.typed-text', {
+                    strings: ["Grow Your Business", "Scale Your Brand", "Drive Revenue", "Convert Customers"],
+                    typeSpeed: 60,
+                    backSpeed: 40,
+                    backDelay: 1500,
+                    loop: true,
+                    showCursor: true,
+                    cursorChar: '|'
+                });
+            }
+        });
+    </script>
+</body>
+</html>
